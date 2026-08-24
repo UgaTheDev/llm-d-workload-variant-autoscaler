@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM quay.io/projectquay/golang:1.26@sha256:fe24778fb3640a23a3cdc40e50e86e06cea01d0c028bdd06550654a7e2a09df1 AS builder
+FROM quay.io/projectquay/golang:1.27@sha256:d40b8b9232ee4175514f2b11c3add29c1e08a5a28db68b196d455b3fca953fa6 AS builder
 ARG TARGETOS
 ARG TARGETARCH
 
